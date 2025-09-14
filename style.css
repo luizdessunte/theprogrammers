@@ -1,0 +1,49 @@
+/* Prática de Inglês Técnico: Usamos nomes de classes em inglês */
+body {
+    background-color: #121212; /* Um cinza bem escuro */
+    color: #E0E0E0; /* Um branco suave */
+    font-family: 'Roboto Mono', monospace; /* Fonte com estilo de programação */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+.main-container {
+max-width: 600px;
+padding: 2rem;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #00FF7F; /* Verde primavera, cor de destaque */
+    margin-bottom: 0.5rem;
+}
+.subtitle {
+font-size: 1.2rem;
+color: #A0A0A0; /* Cinza claro para o subtítulo */
+margin-top: 0;
+}
+
+.content-section h2 {
+font-size: 1.5rem;
+margin-top: 3rem;
+}
+
+footer {
+    margin-top: 3rem;
+    border-top: 1px solid #333;
+    padding-top: 1.5rem;
+}
+.social-links a {
+color: #00FF7F; /* Cor de destaque para os links */
+text-decoration: none;
+margin: 0 10px;
+font-weight: bold;
+}
+
+.social-links a:hover {
+text-decoration: underline;
+}
